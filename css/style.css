@@ -1,0 +1,70 @@
+        
+        /* cores
+        
+        :root {
+    --grafite: #343638;
+    --cinza-azulado: #59666A;
+    --musgo: #78817D;
+    --areia: #A49B8A;
+    --couro: #765B4B;
+    }
+        */
+
+        /* tamanho da pag */
+body{
+    height: 200vh;
+    background-color: #49352D; 
+}
+
+.nome-prin{
+    width: 90px;
+    padding: -20px 10px;
+    /* height: 200px; */
+    color: #fff;
+    font-family: 'Bodoni Moda', serif;
+    font-style: italic;
+    font-size:70px;
+}
+        
+
+.navbar{
+    /* Ligando o flex box no counteiner (tag header )*/
+    display: flex;
+            /* Cola o primeiro elemento na esquerda e o segundo na direita*/
+    justify-content: space-evenly;
+            /* background-color: #A49B8A; */
+    padding: 0 90px;
+    height: 5px;
+    color: #fff;
+}
+
+.menu-link{
+    display: flex;
+    /* cria um espaço entre os elementos filhos de um counteiner */
+    gap: 10px;
+    padding: -80px 10px;
+}
+
+.principal{
+    display: flex;
+    height: 1500px;
+            /* background-color: #49352D; */
+    margin: 10px 0px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+
+a{
+    color: #fff;
+    text-decoration: none;
+}
+
+.info-1{
+    background: linear-gradient(
+    to bottom,
+    #49352D 50%,
+    #355E3B 50%
+    );
+}
