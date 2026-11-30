@@ -1,49 +1,154 @@
-        
-        /* cores
-        
-        :root {
-    --grafite: #343638;
-    --cinza-azulado: #59666A;
-    --musgo: #78817D;
-    --areia: #A49B8A;
-    --couro: #765B4B;
-    }
-        */
 
-        /* tamanho da pag */
 body{
-    height: 200vh;
-    background-color: #49352D; 
+    height: 400vh;
+    background: linear-gradient(
+    to bottom,
+    #49352D 50%,
+    #607F89 50%
+    );
 }
 
 .nome-prin{
     width: 90px;
     padding: -20px 10px;
-    /* height: 200px; */
-    color: #fff;
+    color: #C2B9A9;
     font-family: 'Bodoni Moda', serif;
     font-style: italic;
     font-size:70px;
 }
-        
+
+.frase-apre{
+    text-align: center;
+    position: relative;
+    top: -800px;
+    color: #C2B9A9;
+    font-family: 'Bodoni Moda', serif;
+    font-size:50px;
+}
+
+.info-1{
+    text-align: center;
+    /* position: relative; */
+    top: -150px;
+    color: #C2B9A9;
+    font-family: 'Bodoni Moda', serif;
+    font-size:30px;
+}
+
+.info-2{
+    text-align: left;
+    position: relative;
+    max-width: 700px; /* Parte pesquisada: limita o a largura maxima do texto */
+    line-height: 1.5; /* Parte pesquisada: aumenta o espaçamento entre as linhas */
+    top: 30px;
+    display: flex;
+    color: #C2B9A9;
+    font-family: 'Bodoni Moda', serif;
+    font-size:18px;
+
+}
+
+.icon-1 img{
+   width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+/* parte pesquisada */
+.circulo {
+    border: 2px dashed #765B4B;
+    border-radius: 50%;
+
+    position: relative;
+    top: -380px;
+    left: 400px;
+
+    width: 300px;
+    height: 300px;
+
+    border: 2px dashed #765B4B;
+    border-radius: 50%;
+
+    animation: girar 10s linear infinite;
+
+    animation: girar 10s linear infinite;
+}
+
+.tecnologia {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+
+    animation: girar-inverso 10s linear infinite;
+}
+
+.tecnologia img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Posicionamento */
+
+.tecnologia:nth-child(1) {
+    top: -30px;
+    left: 120px;
+}
+
+.tecnologia:nth-child(2) {
+    right: -30px;
+    top: 120px;
+}
+
+.tecnologia:nth-child(3) {
+    bottom: -30px;
+    left: 120px;
+}
+
+.tecnologia:nth-child(4) {
+    left: -30px;
+    top: 120px;
+}
+
+/* Giro horário */
+
+@keyframes girar {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Giro contrário para manter as imagens retas */
+
+@keyframes girar-inverso {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(-360deg);
+    }
+}
+/* fim da parte pesquisada */
 
 .navbar{
     /* Ligando o flex box no counteiner (tag header )*/
     display: flex;
-            /* Cola o primeiro elemento na esquerda e o segundo na direita*/
-    justify-content: space-evenly;
-            /* background-color: #A49B8A; */
-    padding: 0 90px;
-    height: 5px;
-    color: #fff;
+    padding: 0px 10px;
+    text-align: left;
+    font-size:40px;
+    top: 5px;
+    left: 10px;
+    color: #C2B9A9;
 }
 
-.menu-link{
-    display: flex;
-    /* cria um espaço entre os elementos filhos de um counteiner */
-    gap: 10px;
-    padding: -80px 10px;
-}
+
 
 .principal{
     display: flex;
@@ -61,10 +166,3 @@ a{
     text-decoration: none;
 }
 
-.info-1{
-    background: linear-gradient(
-    to bottom,
-    #49352D 50%,
-    #355E3B 50%
-    );
-}
