@@ -1,0 +1,33 @@
+.obj-prof_t{
+    text-align: left;
+    position: relative;
+    max-width: 900px;
+    line-height: 1.5;
+    top: 30px;
+    color: #C2B9A9;
+    font-family: 'Bodoni Moda', serif;
+    font-size: 30px;
+    margin-right: auto;
+}
+
+.obj-prof_p{
+    text-align: left;
+    position: relative;
+    max-width: 900px;
+    line-height: 1.5;
+    top: 30px;
+    color: #C2B9A9;
+    font-family: 'Bodoni Moda', serif;
+    font-size: 30px;
+    margin-right: auto;
+}
+
+/* parte pesquisada: como fazer a parte da transição de cor ser mais agradavel */
+
+
+
+.secao-azul {
+  background: linear-gradient(to bottom, #62808a 0%, #62808a 70%, #4a342e 100%);
+}
+/*--------------------------------------------------------------  */
+

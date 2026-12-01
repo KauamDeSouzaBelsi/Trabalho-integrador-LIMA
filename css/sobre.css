@@ -1,0 +1,34 @@
+.secao-sobre {
+  background: linear-gradient(to bottom, #4a342e 0%, #4a342e 70%, #62808a 100%);
+}
+
+.info-1{
+    text-align: center;
+    /* position: relative; */
+    top: -150px;
+    color: #C2B9A9;
+    font-family: 'Bodoni Moda', serif;
+    font-size:30px;
+}
+
+.info-2{
+    text-align: left;
+    position: relative;
+    max-width: 900px; /* Parte pesquisada: limita o a largura maxima do texto */
+    line-height: 1.6; /* Parte pesquisada: aumenta o espaçamento entre as linhas */
+    top: 30px;
+    display: flex;
+    color: #C2B9A9;
+    font-family: 'Bodoni Moda', serif;
+    font-size:22px;
+}
+
+.icon-1 img{
+   width: 350px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+    position: relative; /* move a imagem. -100 para esquerda e 100 para direita */
+    left: 200px;/* faz a imagem subir ou descer junto com o top*/
+    top: 80px;
+}

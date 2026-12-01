@@ -1,0 +1,61 @@
+html{
+    background: #784D45;; /* cor de segurança: qualquer sobra fica azul, nunca branca */
+}
+
+body{
+    background: linear-gradient(
+        to bottom,
+        #49352D 0%,
+        #49352D 45%,
+        #607F89 55%,
+        #607F89 100%
+    );
+    margin: 0;
+    padding: 0;
+}
+
+
+
+.navbar ul{
+    display: flex;
+    justify-content: flex-start; /* parte pesquisada: essa parte é responsavel por posicionar os links */
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    color: #C2B9A9;
+    text-decoration: none;
+    font-size: 30px;
+    gap: 15px;/*Parte pesquisada: define o espaço entre os links */
+    flex-direction: row  /*parte pesquisada: deixa os links na horizontal. */
+}
+
+/*Parte pesquisada: mesmo depois de ter clicado no link ele não vai mudar de cor */
+.navbar ul :visited {
+    color: #C2B9A9;
+    text-decoration: none;
+
+    .divisor { background: #4a342e; line-height: 0; }
+    .divisor svg { width: 100%; height: 80px; display: block; }
+}
+/* -------------------------------------------------------------- */
+
+footer {
+    background-color: #784D45;
+    color: #C2B9A9;
+    padding: 50px;
+}
+
+
+
+
+.navbar{
+    /* Ligando o flex box no counteiner (tag header )*/
+    display: flex;
+    padding: 0px 10px;
+    text-align: left;
+    font-size:40px;
+    top: 5px;
+    left: 10px;
+    color: #C2B9A9;
+}

@@ -1,0 +1,92 @@
+.projetos{
+    position: relative;
+    top: 30px;
+    color: #C2B9A9;
+    font-family: 'Bodoni Moda', serif;
+    font-size:50px;
+}
+
+.proj-1{
+    text-align: center;
+    top: -150px;
+    color: #C2B9A9;
+    font-family: 'Bodoni Moda', serif;
+    font-size:90px;
+}
+
+.proj-1_1{
+    text-align: left;
+    position: relative;
+    max-width: 700px; /* Parte pesquisada: limita o a largura maxima do texto */
+    line-height: 1.5; /* Parte pesquisada: aumenta o espaçamento entre as linhas */
+    top: 30px;
+    display: flex;
+    color: #C2B9A9;
+    font-family: 'Bodoni Moda', serif;
+    font-size:33px;
+    left: 50%;
+}
+
+.link-1{
+    text-align: left;
+    position: relative;
+    max-width: 700px; /* Parte pesquisada: limita o a largura maxima do texto */
+    line-height: 1.5; /* Parte pesquisada: aumenta o espaçamento entre as linhas */
+    top: 30px;
+    display: flex;
+    color: #C2B9A9;
+    font-family: 'Bodoni Moda', serif;
+    font-size:18px;
+    left: 50%;
+}
+
+.img-1 {
+    width: 840px;
+    height: auto;
+    object-fit: cover;
+    position: relative;/* faz a imagem subir ou descer junto com o top*/
+    top: -450px;
+}
+
+.proj-2{
+    text-align: center;
+    top: -150px;
+    color: #C2B9A9;
+    font-family: 'Bodoni Moda', serif;
+    font-size:90px;
+}
+
+.proj-2_1{
+    text-align: right;
+    position: relative;
+    max-width: 700px;
+    width: 90%;
+    line-height: 1.5;
+    top: 30px;
+    color: #C2B9A9;
+    font-family: 'Bodoni Moda', serif;
+    font-size: 40px;
+    margin-right: auto;
+}
+
+.link-2{
+    text-align: right;
+    position: relative;
+    max-width: 700px; /* Parte pesquisada: limita o a largura maxima do texto */
+    line-height: 1.5; /* Parte pesquisada: aumenta o espaçamento entre as linhas */
+    top: 30px;
+    display: flex;
+    color: #C2B9A9;
+    font-family: 'Bodoni Moda', serif;
+    font-size:18px;
+    margin-right: auto;
+}
+
+.img-2 {
+    width: 840px !important;
+    height: auto;
+    object-fit: cover;
+    position: relative;/* faz a imagem subir ou descer junto com o top*/
+    left: 800px; /* move a imagem. -100 para esquerda e 100 para direita */
+    top: -650px;
+}
