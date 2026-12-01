@@ -1,26 +1,86 @@
-
-body{
-    height: 400vh;
-    background: linear-gradient(
-    to bottom,
-    #49352D 50%,
-    #607F89 50%
-    );
+html{
+    background: #784D45;; /* cor de segurança: qualquer sobra fica azul, nunca branca */
 }
 
-.nome-prin{
-    width: 90px;
-    padding: -20px 10px;
+body{
+    background: linear-gradient(
+        to bottom,
+        #49352D 0%,
+        #49352D 45%,
+        #607F89 55%,
+        #607F89 100%
+    );
+    margin: 0;
+    padding: 0;
+}
+/* parte pesquisada: como fazer a parte da transição de cor ser mais agradavel */
+
+.secao-sobre {
+  background: linear-gradient(to bottom, #4a342e 0%, #4a342e 70%, #62808a 100%);
+}
+
+.secao-azul {
+  background: linear-gradient(to bottom, #62808a 0%, #62808a 70%, #4a342e 100%);
+}
+/*--------------------------------------------------------------  */
+.apresentacao {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 40px;
+    width: 100%;
+}
+
+.identificacao {
+    flex: 1;
+}
+
+.navbar ul{
+    display: flex;
+    justify-content: flex-start; /* parte pesquisada: essa parte é responsavel por posicionar os links */
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    color: #C2B9A9;
+    text-decoration: none;
+    font-size: 30px;
+    gap: 15px;/*Parte pesquisada: define o espaço entre os links */
+    flex-direction: row  /*parte pesquisada: deixa os links na horizontal. */
+}
+
+/*Parte pesquisada: mesmo depois de ter clicado no link ele não vai mudar de cor */
+.navbar ul :visited {
+    color: #C2B9A9;
+    text-decoration: none;
+
+    .divisor { background: #4a342e; line-height: 0; }
+    .divisor svg { width: 100%; height: 80px; display: block; }
+}
+/* -------------------------------------------------------------- */
+.titulo{
+    width: auto;
+    padding: 0 10px;
+    margin: 0;
     color: #C2B9A9;
     font-family: 'Bodoni Moda', serif;
     font-style: italic;
-    font-size:70px;
+    font-size:30px;
+}
+.nome-prin{
+    width: auto;
+    padding: 0 10px;
+    margin: 0;
+    color: #C2B9A9;
+    font-family: 'Bodoni Moda', serif;
+    font-style: italic;
+    font-size:90px;
 }
 
 .frase-apre{
     text-align: center;
     position: relative;
-    top: -800px;
+    top: -4700px;
     color: #C2B9A9;
     font-family: 'Bodoni Moda', serif;
     font-size:50px;
@@ -38,6 +98,57 @@ body{
 .info-2{
     text-align: left;
     position: relative;
+    max-width: 900px; /* Parte pesquisada: limita o a largura maxima do texto */
+    line-height: 1.6; /* Parte pesquisada: aumenta o espaçamento entre as linhas */
+    top: 30px;
+    display: flex;
+    color: #C2B9A9;
+    font-family: 'Bodoni Moda', serif;
+    font-size:22px;
+}
+
+.icon-1 img{
+   width: 350px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+    position: relative; /* move a imagem. -100 para esquerda e 100 para direita */
+    left: 200px;/* faz a imagem subir ou descer junto com o top*/
+    top: 80px;
+}
+
+.projetos{
+    position: relative;
+    top: 30px;
+    color: #C2B9A9;
+    font-family: 'Bodoni Moda', serif;
+    font-size:50px;
+}
+
+.proj-1{
+    text-align: center;
+    top: -150px;
+    color: #C2B9A9;
+    font-family: 'Bodoni Moda', serif;
+    font-size:90px;
+}
+
+.proj-1_1{
+    text-align: left;
+    position: relative;
+    max-width: 700px; /* Parte pesquisada: limita o a largura maxima do texto */
+    line-height: 1.5; /* Parte pesquisada: aumenta o espaçamento entre as linhas */
+    top: 30px;
+    display: flex;
+    color: #C2B9A9;
+    font-family: 'Bodoni Moda', serif;
+    font-size:33px;
+    left: 50%;
+}
+
+.link-1{
+    text-align: left;
+    position: relative;
     max-width: 700px; /* Parte pesquisada: limita o a largura maxima do texto */
     line-height: 1.5; /* Parte pesquisada: aumenta o espaçamento entre as linhas */
     top: 30px;
@@ -45,42 +156,131 @@ body{
     color: #C2B9A9;
     font-family: 'Bodoni Moda', serif;
     font-size:18px;
-
+    left: 50%;
 }
 
-.icon-1 img{
-   width: 250px;
-    height: 250px;
+.img-1 {
+    width: 840px;
+    height: auto;
     object-fit: cover;
-    border-radius: 10px;
+    position: relative;/* faz a imagem subir ou descer junto com o top*/
+    top: -450px;
+}
+
+.proj-2{
+    text-align: center;
+    top: -150px;
+    color: #C2B9A9;
+    font-family: 'Bodoni Moda', serif;
+    font-size:90px;
+}
+
+.proj-2_1{
+    text-align: right;
+    position: relative;
+    max-width: 700px;
+    width: 90%;
+    line-height: 1.5;
+    top: 30px;
+    color: #C2B9A9;
+    font-family: 'Bodoni Moda', serif;
+    font-size: 40px;
+    margin-right: auto;
+}
+
+.link-2{
+    text-align: right;
+    position: relative;
+    max-width: 700px; /* Parte pesquisada: limita o a largura maxima do texto */
+    line-height: 1.5; /* Parte pesquisada: aumenta o espaçamento entre as linhas */
+    top: 30px;
+    display: flex;
+    color: #C2B9A9;
+    font-family: 'Bodoni Moda', serif;
+    font-size:18px;
+    margin-right: auto;
+}
+
+.img-2 {
+    width: 840px !important;
+    height: auto;
+    object-fit: cover;
+    position: relative;/* faz a imagem subir ou descer junto com o top*/
+    left: 800px; /* move a imagem. -100 para esquerda e 100 para direita */
+    top: -650px;
+}
+
+.obj-prof_t{
+    text-align: left;
+    position: relative;
+    max-width: 900px;
+    line-height: 1.5;
+    top: 30px;
+    color: #C2B9A9;
+    font-family: 'Bodoni Moda', serif;
+    font-size: 30px;
+    margin-right: auto;
+}
+
+.obj-prof_p{
+    text-align: left;
+    position: relative;
+    max-width: 900px;
+    line-height: 1.5;
+    top: 30px;
+    color: #C2B9A9;
+    font-family: 'Bodoni Moda', serif;
+    font-size: 30px;
+    margin-right: auto;
+}
+
+.foo-1{
+    text-align: left;
+    position: relative;
+    max-width: 900px;
+    line-height: 1.5;
+    top: 30px;
+    color: #C2B9A9;
+    font-family: 'Bodoni Moda', serif;
+    font-size: 30px;
+    margin-right: auto;
+}
+
+.foo-1_1{
+    text-align: left;
+    position: relative;
+    max-width: 900px;
+    line-height: 1.5;
+    top: 30px;
+    color: #C2B9A9;
+    font-family: 'Bodoni Moda', serif;
+    font-size: 30px;
+    margin-right: auto;
+}
+
+footer {
+    background-color: #784D45;
+    color: #C2B9A9;
+    padding: 50px;
 }
 
 
 /* parte pesquisada */
 .circulo {
-    border: 2px dashed #765B4B;
-    border-radius: 50%;
-
+    flex-shrink: 0;
     position: relative;
-    top: -380px;
-    left: 400px;
-
-    width: 300px;
-    height: 300px;
-
+    width: 400px;
+    height: 400px;
+    margin-right: 100px;
     border: 2px dashed #765B4B;
     border-radius: 50%;
-
-    animation: girar 10s linear infinite;
-
     animation: girar 10s linear infinite;
 }
 
 .tecnologia {
     position: absolute;
-    width: 60px;
-    height: 60px;
-
+    width: 85px;
+    height: 85px;
     animation: girar-inverso 10s linear infinite;
 }
 
@@ -93,23 +293,23 @@ body{
 /* Posicionamento */
 
 .tecnologia:nth-child(1) {
-    top: -30px;
-    left: 120px;
+    top: -42px;
+    left: calc(50% - 42px);
 }
 
 .tecnologia:nth-child(2) {
-    right: -30px;
-    top: 120px;
+    right: -42px;
+    top: calc(50% - 42px);
 }
 
 .tecnologia:nth-child(3) {
-    bottom: -30px;
-    left: 120px;
+    bottom: -42px;
+    left: calc(50% - 42px);
 }
 
 .tecnologia:nth-child(4) {
-    left: -30px;
-    top: 120px;
+    left: -42px;
+    top: calc(50% - 42px);
 }
 
 /* Giro horário */
@@ -147,22 +347,3 @@ body{
     left: 10px;
     color: #C2B9A9;
 }
-
-
-
-.principal{
-    display: flex;
-    height: 1500px;
-            /* background-color: #49352D; */
-    margin: 10px 0px;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-}
-
-
-a{
-    color: #fff;
-    text-decoration: none;
-}
-

@@ -7,47 +7,118 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <header class="navbar">
-       portifolio de 
+
+    <header>
+        <nav class="navbar">
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#info-1">Sobre</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#obj-prof_p">Objetivos proficionais</a></li>
+                <li><a href="#Contato">Contato</a></li>
+            </ul>
+        </nav>
     </header>
 
-    <h1 class="nome-prin">
-        KAUAM DE SOUZA BELSI
-    </h1>
+<div class="apresentacao">
 
+    <div class="identificacao">
 
-<div class="circulo">
-    <!-- logo PHP -->
-    <div class="tecnologia">
-        <img src="assets/php-logo.webp" alt="logo do PHP">
+        <h1 class="titulo">portifolio de</h1>
+
+        <h1 class="nome-prin">
+            KAUAM<br>
+            DE SOUZA<br>
+            BELSI
+        </h1>
+
+        <h1 class="frase-apre">
+            amo tecnologia, amo ser dev
+        </h1>
+
     </div>
-    <!-- logo HTML 5 -->
-    <div class="tecnologia">
-        <img src="assets/html5-logo-icon-svg-download-png-1720089.webp" alt="logo do HTML 5">
-    </div>
-    <!-- logo postgresql -->
-    <div class="tecnologia">
-        <img src="assets/postgresql-icon-svg-download-png-1175122.webp" alt="logo do postgresql">
-    </div>
-    <!-- logo python -->
-    <div class="tecnologia">
-        <img src="assets/python-logo-4.webp" alt="logo do python">
+<!--Parte pesquisada: fazendo a transição de cor ser mais agradavel -->
+    <div class="divisor">
+  <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+    <path d="M0,60 C360,120 1080,0 1440,60 L1440,120 L0,120 Z" fill="#62808a"/>
+  </svg>
+</div>
+<!-- ------------------------------------------------------------- -->
+
+    <div class="circulo">
+
+        <div class="tecnologia">
+            <img src="assets/php-logo.webp" alt="PHP">
+        </div>
+
+        <div class="tecnologia">
+            <img src="assets/html5-logo-icon-svg-download-png-1720089.webp" alt="HTML">
+        </div>
+
+        <div class="tecnologia">
+            <img src="assets/postgresql-icon-svg-download-png-1175122.webp" alt="PostgreSQL">
+        </div>
+
+        <div class="tecnologia">
+            <img src="assets/python-logo-4.webp" alt="Python">
+        </div>
+
     </div>
 
 </div>
-
-<div class="info-1">
+<div class="info-1" id="info-1">
     <p>olá, sou um estudante de Desenvolvimento de sistemas que esta no segundo semestre. Estou querendo trabalhar na area de engenharia de software, mais especificamente com a linguagem C#.
     </p>
 </div>
 
 <div class="info-2">
-    Sou um estudante de 16 anos do Sesi onde eu estou cursando Desenvlvimento de sistemas (DS). <br> Eu crie essse interesse pela area da programação quando eu fui para o Sesi, onde eu fui sorteado para entrar no curo de DS, curso esse que me chamou mais atenção e por eu gostar bastante de tecnologia.<br> Meu objetivos profissionais é me tornar dev de engenharia de software e me apromorar nas areas de banco de dados, melhorar meu entendimento linguagens e programação que estejam relacionadas a area de engenharia de software.<br> As areas de programação que eu mais tenho interesse são a parte de back-end e banco de dados
+    <p>Sou um estudante de 16 anos do Sesi onde eu estou cursando Desenvlvimento de sistemas (DS). <br> Eu crie essse interesse pela area da programação quando eu fui para o Sesi, onde eu fui sorteado para entrar no curo de DS, curso esse que me chamou mais atenção e por eu gostar bastante de tecnologia.<br> Meu objetivos profissionais é me tornar dev de engenharia de software e me apromorar nas areas de banco de dados, melhorar meu entendimento linguagens e programação que estejam relacionadas a area de engenharia de software.<br> As areas de programação que eu mais tenho interesse são a parte de back-end e banco de dados</p>
     <div class="icon-1">
         <img src="assets/icon banco de dados.png" alt="icone do banco de dados">
     </div>
 </div>
 
+<div>
+    <h1 class="projetos" id="projetos"> projetos pessoais:</h1>
+    <!-- Primeiro projeto -->
+    <h2 class="proj-1">sistema-de-cabeleireiro</h2>
+    <p class="proj-1_1">Meu primeiro "grande projeto". Ele engloba a parte de banco de dados,back-end e front-end. fiz ele com o intuito de facilitar o gerenciamento de um salão de beleza, tendo partes administrativa para gerenciar cortes, controlar o estoque de produtos e acompanhar os atendimentos. <br> O projeto foi desenvolvido usando PHP, PostgreSQL, HTML e CSS, com conexão ao banco de dados através de PDO.
+    </p>
+    <a class="link-1" href="https://github.com/KauamDeSouzaBelsi/sistema-de-cabeleireiro" target="_blank">
+    Ver projeto no GitHub
+    </a>
+    <img class="img-1" src="assets/demonstração do site.png" alt="">
+</div>
+
+<div>
+    <!-- Segundo projeto -->
+    <h2 class="proj-2">Consultoria</h2>
+    <p class="proj-2_1">projeto de banco de dados, mais especificamente da parte de analise de dados  e análise de dados desenvolvidos em Python e transformando informações em graficos e indicadores para ajudar a identificar padrões e possíveis problemas. O projeto tem três cenários: análise de vendas de eletrônicos, monitoramento de máquinas e desempenho acadêmico de estudantes.  </p>
+    <a class="link-2" href="https://github.com/KauamDeSouzaBelsi/Consultoria" target="_blank">
+    Ver projeto no GitHub
+    </a>
+    <img class="img-2" src="assets/demonstração consultoria.png" alt="">
+</div>
+
+<div>
+    <!-- Objetivos profissionais -->
+    <h1 class="obj-prof_t" id="obj-prof_p">Objetivos profissionais</h1>
+    <p class="obj-prof_p">Durante o curso de DS aprendi muitos conteudos,sendo eles: Arquitetura de Redes, Levantamento de Requisitos, Sistemas Operacionais, Lógica de Programação e Algoritmos, back-end, linguagem de marcação e banco de dados. Mas faço outro outro curo, sendo excel completo e outros cursos de competencia transversal</p>
+</div>
+
+<footer>
+    <div class="foo-1">
+    <h2 id="Contato">Kauam de Souza</h2>
+    <p>Estudante de Desenvolvimento de Sistemas</p>
+    </div>
+
+    <div class="foo-1_1">
+        <h3>Contato</h3>
+        
+        <a href="https://github.com/KauamDeSouzaBelsi"                target="_blank">GitHub</a>
+        <a href="mailto:kauam.belsi@edu.senai.br">E-mail</a>
+    </div>
+</footer>
 </body>
 <body>
     <h1 class="frase-apre">amo tecnologia, amo ser dev</h1>
