@@ -1,34 +1,137 @@
-.secao-sobre {
-  background: linear-gradient(to bottom, #4a342e 0%, #4a342e 70%, #62808a 100%);
+
+/* SOBRE */
+
+.sobre {
+    padding: 4rem 0;
+    min-height: 80vh;
 }
 
-.info-1{
+.sobre-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.2rem;
+}
+
+/* PAINÉIS */
+
+.sobre-card {
+    background: var(--painel);
+    border: 1px solid var(--linha);
+    padding: 1.5rem;
+    transition: .2s;
+}
+
+.sobre-card:hover {
+    border-color: var(--acento);
+    transform: translateY(-3px);
+}
+
+.sobre-card h2 {
+    color: var(--acento);
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+
+.sobre-card p {
+    margin: 0;
+    text-align: justify;
+}
+
+/* PROJETOS E EXPERIÊCIAS */
+.pro-exp{
+    background: var(--painel);
+    border: 1px solid var(--linha);
+    padding: 1.5rem;
+    transition: .2s;
+}
+
+.pro-exp h2 {
+    color: var(--acento);
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+
+.pro-exp {
+    transition: .2s;
+    
+}
+
+.pro-exp:hover {
+    border-color: var(--acento);
+    transform: translateY(-3px);
+}
+
+/* TRAJETÓRIA */
+
+.trajetoria {
+    grid-row: span 2;
+}
+
+.trajetoria h3 {
+    color: var(--azul);
+    font-size: .9rem;
+    margin-top: 1.5rem;
+}
+
+.trajetoria ul {
+    padding-left: 1.2rem;
+}
+
+.trajetoria li {
+    margin-bottom: .4rem;
+}
+
+/* INTERESSES */
+
+.interesses-lista {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: .8rem;
+}
+
+.interesse {
+    background: var(--fundo2);
+    border: 1px solid var(--linha);
+    padding: 1rem .5rem;
     text-align: center;
-    /* position: relative; */
-    top: -150px;
-    color: #C2B9A9;
-    font-family: 'Bodoni Moda', serif;
-    font-size:30px;
 }
 
-.info-2{
-    text-align: left;
-    position: relative;
-    max-width: 900px; /* Parte pesquisada: limita o a largura maxima do texto */
-    line-height: 1.6; /* Parte pesquisada: aumenta o espaçamento entre as linhas */
-    top: 30px;
-    display: flex;
-    color: #C2B9A9;
-    font-family: 'Bodoni Moda', serif;
-    font-size:22px;
+.interesse span {
+    display: block;
+    color: var(--acento);
+    font-size: 2rem;
+    margin-bottom: .5rem;
 }
 
-.icon-1 img{
-   width: 350px;
-    height: 350px;
-    object-fit: cover;
-    border-radius: 10px;
-    position: relative; /* move a imagem. -100 para esquerda e 100 para direita */
-    left: 200px;/* faz a imagem subir ou descer junto com o top*/
-    top: 80px;
+.interesse strong {
+    display: block;
+}
+
+.interesse small {
+    display: block;
+    color: var(--azul);
+    font-size: .7rem;
+}
+
+.fim-terminal {
+    color: var(--azul);
+    font-size: .75rem;
+    text-align: right;
+    margin-top: 1.5rem;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 700px) {
+    .sobre-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .trajetoria {
+        grid-row: auto;
+    }
+
+    .interesses-lista {
+        grid-template-columns: 1fr;
+    }
 }
