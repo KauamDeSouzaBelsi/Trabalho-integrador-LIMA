@@ -11,13 +11,22 @@
   color-scheme: dark;
 }
 
+@font-face {
+  font-family: 'TerminalLocal';
+  src: url('../fonts/DejaVuSansMono.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 * { box-sizing: border-box; }
 
 html { scroll-behavior: smooth; }
 
 body {
   margin: 0;
-  font-family: 'IBM Plex Mono', monospace;
+  font-family: 'IBM Plex Mono', 'TerminalLocal', monospace;
+  color: rgb(201, 191, 174);
   color: var(--texto);
   line-height: 1.7;
   background: linear-gradient(var(--fundo), var(--fundo2), #1f1a1a);
@@ -41,7 +50,7 @@ h1, h2, h3 { margin: 0; font-weight: 600; }
   border-bottom: 1px solid var(--linha);
 }
 
-.topbar .prompt { color: var(--azul); }
+.topbar .prompt { color: var(--azul); font-family: 'TerminalLocal', monospace; }
 .topbar .prompt b { color: var(--acento); }
 .topbar nav { display: flex; flex-wrap: wrap; gap: 1rem; }
 .topbar nav a::before { content: "["; color: var(--linha); }
@@ -60,6 +69,90 @@ main {
 
 
 section { padding: 4rem 0 2rem; }
+
+/* Elementos comuns do portfólio */
+.hero {
+  position: relative;
+  isolation: isolate;
+  background-image:
+    radial-gradient(ellipse at 75% 25%, rgba(111, 138, 148, .16), transparent 45%),
+    linear-gradient(135deg, rgba(42, 33, 29, .85), rgba(20, 17, 15, .25));
+  border-bottom: 1px solid var(--linha);
+  padding: 4rem 2rem;
+}
+
+.hero::after {
+  content: '//';
+  position: absolute;
+  right: 8%;
+  bottom: 12%;
+  color: rgba(208, 138, 60, .35);
+  font-size: clamp(3rem, 8vw, 6rem);
+  transform: rotate(-8deg);
+  pointer-events: none;
+}
+
+.hero .prompt::after {
+  content: ' _';
+  color: var(--acento);
+  animation: cursor-pisca 1s steps(2, start) infinite;
+}
+
+@keyframes cursor-pisca {
+  to { visibility: hidden; }
+}
+
+.print-button {
+  display: inline-block;
+  padding: .7rem 1rem;
+  color: var(--texto);
+  background: linear-gradient(120deg, var(--painel), var(--fundo2));
+  border: 1px solid var(--linha);
+  border-radius: 5px;
+  font: inherit;
+  cursor: pointer;
+  transition: .25s ease;
+}
+
+.print-button:hover {
+  color: var(--fundo);
+  background: linear-gradient(120deg, var(--acento), #e3aa65);
+  transform: translateY(-2px) scale(1.02);
+}
+
+.site-footer {
+  margin-top: 4rem;
+  padding: 2rem 4%;
+  text-align: center;
+  color: var(--texto);
+  background-image: linear-gradient(120deg, var(--fundo2), var(--painel), var(--fundo));
+  border-top: 1px solid var(--linha);
+  font-family: 'TerminalLocal', monospace;
+}
+
+.site-footer p { margin: .4rem 0 1rem; }
+.site-footer small { color: var(--azul); }
+
+/* Impressão / salvar como PDF */
+@page { size: A4; margin: 1.5cm; }
+
+@media print {
+  body { background: #fff !important; color: #111 !important; font-family: Arial, sans-serif; }
+  .topbar, .print-button, .site-footer, .hero::after { display: none !important; }
+  main { max-width: none; padding: 0; }
+  section, article, .janela, .contato-container, .obj-princi {
+    break-inside: avoid;
+    color: #111 !important;
+    background: #fff !important;
+    border-color: #999 !important;
+    box-shadow: none !important;
+    clip-path: none !important;
+  }
+  h1, h2, h3, p, li, a, small, strong { color: #111 !important; }
+  a { text-decoration: underline; }
+  img { max-width: 100% !important; filter: none !important; }
+  * { animation: none !important; transition: none !important; transform: none !important; }
+}
 
 .titulo-sec {
   color: var(--azul);
@@ -138,3 +231,12 @@ section { padding: 4rem 0 2rem; }
 }
 
 .modulo:hover img { filter: none; }
+
+/* Destaque com border-image em um módulo de habilidade */
+.modulo:nth-child(6) {
+  border: 2px solid transparent;
+  border-image: linear-gradient(135deg, var(--acento), var(--azul), var(--ferrugem)) 1;
+}
+
+/* currentColor mantém a borda acompanhando a cor do link */
+.repo-link, .contato-card a, .projeto-card a { border-bottom: 1px solid currentColor; }

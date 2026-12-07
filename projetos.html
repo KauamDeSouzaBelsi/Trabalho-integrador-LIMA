@@ -1,101 +1,80 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PROJETOS</title>
-    <nav></nav>
-        <link rel="stylesheet" href="css/index.css">
-        <link rel="stylesheet" href="css/projetos.css">
-        <link rel="stylesheet" href="css/projetos.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projetos — Portfólio</title>
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="stylesheet" href="css/projetos.css">
 </head>
 <body>
-    
-      <header class="topbar">
-            <div class="prompt">kauam<b>@</b>portfolio:~$</div>
+  <header class="topbar">
+    <div class="prompt">kauam<b>@</b>portfolio:~$</div>
+    <nav class="navegacao" aria-label="Navegação principal">
+      <a href="index.html">início</a>
+      <a href="sobre.html">sobre</a>
+      <a href="projetos.html" aria-current="page">projetos</a>
+      <a href="objetivos-proficionais.html">objetivos profissionais</a>
+      <a href="contatos.html">contato</a>
+    </nav>
+  </header>
 
-        <nav class="navegacao">
-            <a href="index.html">início</a>
-            <a href="sobre.html">sobre</a>
-            <a href="projetos.html">projetos</a>
-            <a href="objetivos-proficionais.html">objetivos profissionais</a>
-            <a href="contatos.html">contato</a>
-        </nav>
-        </header>
+  <main>
+    <h1 class="titulo-pagina">PROJETOS PESSOAIS</h1>
 
-        <h1 class="titulo-pagina">PROJETOS PESSOAIS</h1>
-
-    <!-- SISTAMA-CABELEIREIRO -->
     <section class="projeto">
-        <article class="sis-cabelo-txt">
-            <h1>01 // SISTAMA-CABELEIREIRO </h1>
-            <p>
-                o projeto foi pensado para facilitar a administração de um salão de beleza , onde ele busca facilitar a parte de agendamentos, gestão de estoque e adição e atualização de novos cortes
-
-                <h2>// TECNOLOGIAS UTILIZADAS</h2>
-                <h3> PHP <br> CSS <br> HTML <br> PostgresSQL </h3>
-
-                <h2> OQUE FOI DESENVOLVIDO</h2>
-                <p>
-                    - sistema de agendamento <br>
-                    - sisttema de cadastro <br>
-                    - sistema de login <br>
-                    - integração com o banco de dados <br>
-                    - funcionalidades de gerenciamento <br>
-                </p>
-                </article>
-
-                <a href="assets/codigo mini-sistama.png" target="_blank">
-                <img src="assets/codigo mini-sistama.png"alt="Código do sistema de cabeleireiro">
-                </a>
-                <link rel="stylesheet" href="https://github.com/KauamDeSouzaBelsi/sistema-de-cabeleireiro">
-                </article>
-            </p>
+      <article class="sis-cabelo-txt">
+        <h2>01 // SISTEMA DE CABELEIREIRO</h2>
+        <p>Projeto pensado para facilitar a administração de um salão de beleza, incluindo agendamentos, gestão de estoque e cadastro e atualização de cortes.</p>
+        <h3>// TECNOLOGIAS UTILIZADAS</h3>
+        <p>PHP · HTML · CSS · PostgreSQL</p>
+        <h3>// O QUE FOI DESENVOLVIDO</h3>
+        <ul>
+          <li>Sistema de agendamento</li><li>Cadastro de usuários</li><li>Sistema de login</li>
+          <li>Integração com banco de dados</li><li>Funcionalidades de gerenciamento</li>
+        </ul>
+        <a class="repo-link" href="https://github.com/KauamDeSouzaBelsi/sistema-de-cabeleireiro" target="_blank" rel="noopener noreferrer">VISUALIZAR REPOSITÓRIO →</a>
+      </article>
+      <a class="projeto-imagem" href="assets/codigo mini-sistama.png" target="_blank" rel="noopener noreferrer" aria-label="Abrir imagem do código do sistema de cabeleireiro">
+        <img src="assets/codigo mini-sistama.png" alt="Trecho de código do sistema de cabeleireiro">
+      </a>
     </section>
 
-        <!-- CONSULTORIA -->
-        <section class="projeto invertido">
-            <article class="consul-txt">
-                
-                <h1>02 // CONSULTORIA </h1>
+    <section class="projeto invertido">
+      <article class="consul-txt">
+        <h2>02 // CONSULTORIA</h2>
+        <p>Projeto de análise de dados por meio de arquivos CSV, explorando informações como datas, preços unitários e avaliações.</p>
+        <h3>// TECNOLOGIAS UTILIZADAS</h3>
+        <p>Python · Pandas · Seaborn</p>
+        <h3>// O QUE FOI DESENVOLVIDO</h3>
+        <ul><li>Criação de tabelas</li><li>Cálculo de média e mediana</li><li>Criação de gráficos comparativos</li></ul>
+        <a class="repo-link" href="https://github.com/KauamDeSouzaBelsi/Consultoria" target="_blank" rel="noopener noreferrer">VISUALIZAR REPOSITÓRIO →</a>
+      </article>
+      <a class="projeto-imagem" href="assets/codigo consultoria.png" target="_blank" rel="noopener noreferrer" aria-label="Abrir imagem do código da Consultoria">
+        <img src="assets/codigo consultoria.png" alt="Trecho de código do projeto Consultoria">
+      </a>
+    </section>
 
-                <p>
-                    nesse projeto visa fazera analide de dados por meio de arquivos .csv, tirando dados im portantes como, data, preço unitario, avaliação, media , mediana, entre outros dados
-                </p>
-                <h2>// TECNOLOGIAS UTILIZADAS</h2>
-                <h3>PYTHON <br> PANDAS <br> SEABORN </h3>
+    <section class="projeto">
+      <article class="sis-simp-txt">
+        <h2>03 // MINI SISTEMA SIMPLES</h2>
+        <p>Projeto desenvolvido para estudar a arquitetura MVC (Model-View-Controller), organizando a aplicação em diferentes responsabilidades. O sistema possui uma estrutura básica para gerenciar e listar usuários, separando modelos, controladores e visualizações.</p>
+        <h3>// TECNOLOGIAS UTILIZADAS</h3>
+        <p>PHP</p>
+        <h3>// O QUE FOI DESENVOLVIDO</h3>
+        <ul><li>Estrutura em arquitetura MVC</li><li>Roteamento básico</li><li>Listagem de usuários</li></ul>
+        <a class="repo-link" href="https://github.com/KauamDeSouzaBelsi/miniSistemaSimples" target="_blank" rel="noopener noreferrer">VISUALIZAR REPOSITÓRIO →</a>
+      </article>
+      <a class="projeto-imagem" href="assets/miniSistemaSimples.png" target="_blank" rel="noopener noreferrer" aria-label="Abrir imagem do Mini Sistema Simples">
+        <img src="assets/miniSistemaSimples.png" alt="Trecho de código do Mini Sistema Simples">
+      </a>
+    </section>
+  </main>
 
-                <h2> OQUE FOI DESENVOLVIDO</h2>
-                <p>
-                    - criação de tabelas <br>
-                    - mostrar dados como media e mediana entre outros <br>
-                    - criação de graficos comparativos 
-                </p>
-            </article>
-            <a href="assets/codigo mini-sistama.png" target="_blank">
-             <img  src="assets/codigo consultoria.png" alt="Código da consultoria">
-            </a>
-        </section>
-
-        <!-- miniSistemaSimples -->
-        <section class="projeto">
-            <article class="sis-simp-txt">
-                
-                <h1> 03 // MINI-SISTEMA-SIMPLES </h1>
-                <p>
-                    esse projeto foi desenvolvido para explorar a arquitetura MVC (Model-View-Controller), organizando as aplicações em diferentes rsponsabilidades.O sistema tem uma estrutura basica para gerenciar e listar usuarios, usando a separação de modelos, controladores e visualizações.
-                </p>
-                <h2>TECNOLOGIAS UTILIZADAS</h2>
-                <h3> PHP </h3>
-                <h2> OQUE FOI DESENVOLVIDO</h2>
-                <p>
-                    - estrutura em arquitetura MVC <br>
-                    - roteamento básico <br>
-                </p>
-            </article>
-            <a href="assets/codigo mini-sistama.png" target="_blank">
-                <img src="assets/miniSistemaSimples.png" alt="linas de codigo">
-            </a>
-        </section>
+  <footer class="site-footer">
+    <p>KAUAM DE SOUZA BELSI // PORTFÓLIO PESSOAL</p>
+    <button class="print-button" type="button" onclick="window.print()">IMPRIMIR / SALVAR PDF</button>
+    <br><small>Desenvolvido com HTML e CSS // 2026</small>
+  </footer>
 </body>
 </html>
