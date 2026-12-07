@@ -29,6 +29,12 @@
     color: var(--acento);
 }
 
+.topbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+}
 
 /*TÍTULO DA PÁGINA */
 
@@ -39,7 +45,6 @@
     letter-spacing: 3px;
     margin: 50px 0 10px;
 
-    transform: translateY(137px);
 }
 
 

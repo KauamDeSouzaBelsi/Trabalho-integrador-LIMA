@@ -1,33 +1,77 @@
-.obj-prof_t{
+
+/* TÍTULO DA PÁGINA */
+.titulo-pagina {
+    text-align: center;
+    color: var(--acento);
+    font-size: clamp(1.8rem, 4vw, 3rem);
+    letter-spacing: 3px;
+    margin: 50px 0 10px;
+
+    
+}
+
+/* PAINEL PRINCIPAL */
+.obj-princi {
+
+    width: 85%;
+    max-width: 1100px;
+    margin: 100px auto 100px;
+    padding: 40px;
+
+
+    background-color: var(--painel);
+    border: 1px solid var(--linha);
+    border-radius: 8px;
+
+}
+/* TÍTULOS DAS SEÇÕES */
+.obj-princi h1 {
+    color: var(--acento);
+    font-size: 1.25rem;
+    letter-spacing: 1px;
     text-align: left;
-    position: relative;
-    max-width: 900px;
-    line-height: 1.5;
-    top: 30px;
-    color: #C2B9A9;
-    font-family: 'Bodoni Moda', serif;
-    font-size: 30px;
-    margin-right: auto;
+    margin: 0 0 20px;
 }
 
-.obj-prof_p{
-    text-align: left;
-    position: relative;
-    max-width: 900px;
-    line-height: 1.5;
-    top: 30px;
-    color: #C2B9A9;
-    font-family: 'Bodoni Moda', serif;
-    font-size: 30px;
-    margin-right: auto;
+
+/* SEPARAÇÃO ENTRE OS ASSUNTOS */
+.obj-princi h1:not(:first-of-type) {
+    border-top: 1px solid var(--linha);
+    padding-top: 30px;
+    margin-top: 35px;
 }
 
-/* parte pesquisada: como fazer a parte da transição de cor ser mais agradavel */
-
-
-
-.secao-azul {
-  background: linear-gradient(to bottom, #62808a 0%, #62808a 70%, #4a342e 100%);
+/* TEXTOS */
+.obj-princi p {
+    color: var(--texto);
+    font-size: .95rem;
+    line-height: 1.9;
+    margin: 0;
+    text-align: justify;
 }
-/*--------------------------------------------------------------  */
 
+/* EFEITO AO PASSAR O MOUSE */
+.obj-princi h1:hover {
+    color: var(--azul);
+    transition: .3s ease;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 800px) {
+    .obj-princi {
+        width: 90%;
+        padding: 25px;
+    }
+
+    .obj-princi h1 {
+        font-size: 1.05rem;
+    }
+
+    .obj-princi p {
+        font-size: .88rem;
+    }
+
+    .titulo-pagina {
+        margin-top: 60px;
+    }
+}
