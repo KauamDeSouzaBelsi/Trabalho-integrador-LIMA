@@ -1,92 +1,205 @@
-.projetos{
-    position: relative;
-    top: 30px;
-    color: #C2B9A9;
-    font-family: 'Bodoni Moda', serif;
-    font-size:50px;
+.navegacao {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
 }
 
-.proj-1{
+.navegacao a {
+    color: var(--texto);
+    text-decoration: none;
+    font-size: 1rem;
+    transition: .3s ease;
+}
+
+.navegacao a::before {
+    content: "[";
+    color: var(--azul);
+    margin-right: 5px;
+}
+
+.navegacao a::after {
+    content: "]";
+    color: var(--azul);
+    margin-left: 5px;
+}
+
+.navegacao a:hover {
+    color: var(--acento);
+}
+
+
+/*TÍTULO DA PÁGINA */
+
+.titulo-pagina {
     text-align: center;
-    top: -150px;
-    color: #C2B9A9;
-    font-family: 'Bodoni Moda', serif;
-    font-size:90px;
+    color: var(--acento);
+    font-size: clamp(1.8rem, 4vw, 3rem);
+    letter-spacing: 3px;
+    margin: 50px 0 10px;
+
+    transform: translateY(137px);
 }
 
-.proj-1_1{
-    text-align: left;
-    position: relative;
-    max-width: 700px; /* Parte pesquisada: limita o a largura maxima do texto */
-    line-height: 1.5; /* Parte pesquisada: aumenta o espaçamento entre as linhas */
-    top: 30px;
+
+/*  ESTRUTURA DOS PROJETOS */
+
+.projeto {
     display: flex;
-    color: #C2B9A9;
-    font-family: 'Bodoni Moda', serif;
-    font-size:33px;
-    left: 50%;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+
+    width: 85%;
+    margin: 80px auto;
+
+    /* Sobrescreve o padding da section do index.css */
+    padding: 0;
 }
 
-.link-1{
-    text-align: left;
-    position: relative;
-    max-width: 700px; /* Parte pesquisada: limita o a largura maxima do texto */
-    line-height: 1.5; /* Parte pesquisada: aumenta o espaçamento entre as linhas */
-    top: 30px;
-    display: flex;
-    color: #C2B9A9;
-    font-family: 'Bodoni Moda', serif;
-    font-size:18px;
-    left: 50%;
+/* Inverte a posição do segundo projeto */
+
+.projeto.invertido {
+    flex-direction: row-reverse;
 }
 
-.img-1 {
-    width: 840px;
-    height: auto;
+
+/* CARTÕES DE TEXTO */
+
+.projeto article {
+    width: 48%;
+    flex-shrink: 0;
+    box-sizing: border-box;
+
+    padding: 30px;
+
+    background-color: var(--painel);
+    border: 1px solid var(--linha);
+    border-radius: 8px;
+
+    transition: .3s ease;
+}
+
+.projeto article:hover {
+    border-color: var(--acento);
+    transform: translateY(-5px);
+}
+
+/* IMAGENS */
+
+/* Sistema de cabeleireiro */
+.projeto:nth-of-type(1) img {
+    width: 100%;
+    height: 450px;
+    flex-shrink: 0;
     object-fit: cover;
-    position: relative;/* faz a imagem subir ou descer junto com o top*/
-    top: -450px;
+    object-position: center;
+    border: 1px solid var(--linha);
+    border-radius: 8px;
+    cursor: zoom-in;
+    transition: .3s ease;
 }
 
-.proj-2{
-    text-align: center;
-    top: -150px;
-    color: #C2B9A9;
-    font-family: 'Bodoni Moda', serif;
-    font-size:90px;
-}
 
-.proj-2_1{
-    text-align: right;
-    position: relative;
-    max-width: 700px;
-    width: 90%;
-    line-height: 1.5;
-    top: 30px;
-    color: #C2B9A9;
-    font-family: 'Bodoni Moda', serif;
-    font-size: 40px;
-    margin-right: auto;
-}
+/* .projeto:nth-of-type(1) a{
+    width: 50%;
+    height: 200px;
+} */
 
-.link-2{
-    text-align: right;
-    position: relative;
-    max-width: 700px; /* Parte pesquisada: limita o a largura maxima do texto */
-    line-height: 1.5; /* Parte pesquisada: aumenta o espaçamento entre as linhas */
-    top: 30px;
-    display: flex;
-    color: #C2B9A9;
-    font-family: 'Bodoni Moda', serif;
-    font-size:18px;
-    margin-right: auto;
-}
-
-.img-2 {
-    width: 840px !important;
-    height: auto;
+/* Consultoria */
+.projeto:nth-of-type(2) img {
+    width: 100%;
+    height: 350px;
+    flex-shrink: 0;
     object-fit: cover;
-    position: relative;/* faz a imagem subir ou descer junto com o top*/
-    left: 800px; /* move a imagem. -100 para esquerda e 100 para direita */
-    top: -650px;
+    object-position: center;
+    border: 1px solid var(--linha);
+    border-radius: 8px;
+    cursor: zoom-in;
+    transition: .3s ease;
+}
+
+
+.projeto img {
+    cursor: zoom-in;
+    transition: .3s ease;
+}
+
+.projeto img:hover {
+    transform: scale(1.02);
+    border-color: var(--acento);
+}
+
+/* Mini sistema */
+.projeto:nth-of-type(3) img {
+    width: 100%;
+    height: 200px;
+    flex-shrink: 0;
+    object-fit: cover;
+    object-position: center;
+    border: 1px solid var(--linha);
+    border-radius: 8px;
+    cursor: zoom-in;
+    transition: .3s ease;
+}
+
+
+
+
+
+/* TÍTULOS */
+
+.projeto h1 {
+    color: var(--acento);
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+}
+
+.projeto h2 {
+    color: var(--azul);
+    font-size: 1rem;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+
+/* TEXTOS */
+
+.projeto p,
+.projeto h3 {
+    color: var(--texto);
+    font-size: .9rem;
+    line-height: 1.8;
+}
+
+.projeto h3 {
+    font-weight: normal;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 800px) {
+
+    .projeto,
+    .projeto.invertido {
+        flex-direction: column;
+        width: 90%;
+        gap: 20px;
+        margin: 50px auto;
+    }
+
+    .projeto img,
+    .projeto article {
+        width: 100%;
+    }
+
+    .projeto img {
+        height: auto;
+    }
+
+    .projeto article {
+        padding: 22px;
+    }
 }

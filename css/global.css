@@ -1,18 +1,4 @@
-html{
-    background: #784D45;; /* cor de segurança: qualquer sobra fica azul, nunca branca */
-}
 
-body{
-    background: linear-gradient(
-        to bottom,
-        #49352D 0%,
-        #49352D 45%,
-        #607F89 55%,
-        #607F89 100%
-    );
-    margin: 0;
-    padding: 0;
-}
 
 
 
