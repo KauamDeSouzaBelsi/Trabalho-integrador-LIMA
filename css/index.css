@@ -48,6 +48,7 @@ h1, h2, h3 { margin: 0; font-weight: 600; }
   padding: .8rem 4%;
   background: rgba(20,17,15,.92);
   border-bottom: 1px solid var(--linha);
+  z-index: 10;
 }
 
 .topbar .prompt { color: var(--azul); font-family: 'TerminalLocal', monospace; }
